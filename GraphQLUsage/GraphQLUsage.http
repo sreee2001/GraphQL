@@ -1,0 +1,6 @@
+@GraphQLUsage_HostAddress = http://localhost:5032
+
+GET {{GraphQLUsage_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
