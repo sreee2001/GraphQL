@@ -31,7 +31,7 @@ namespace AdvancedUsage
         public IEnumerable<FirewallRule> GetFirewallRules()
         {
             var rules = new List<FirewallRule>();
-            var process = new Process
+            using var process = new Process
             {
                 StartInfo = new ProcessStartInfo
                 {

@@ -1,6 +1,10 @@
 @AdvancedUsage_HostAddress = http://localhost:5258
 
-GET {{AdvancedUsage_HostAddress}}/weatherforecast/
-Accept: application/json
+POST {{AdvancedUsage_HostAddress}}/graphql
+Content-Type: application/json
+
+{
+  "query": "{ firewallRules { ruleName enabled direction action profile localIP remoteIP protocol localPort remotePort } }"
+}
 
 ###
